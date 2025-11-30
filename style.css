@@ -1,0 +1,152 @@
+html {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100vw;
+  font-family: "Space Mono", monospace;
+}
+
+body {
+  background-color: hsl(185, 41%, 84%);
+  margin: 0;
+  height: 100%;
+}
+main {
+  background-color: white;
+  border-top-left-radius: 40px;
+  border-top-right-radius: 40px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+
+  padding: 40px;
+}
+label {
+  display: block;
+}
+
+.percentage-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  width: 100%;
+}
+
+.result {
+  background-color: hsl(183, 100%, 15%);
+  color: white;
+  width: 100%;
+  border-radius: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+h2 {
+  margin: 0;
+  margin-bottom: 0;
+  font-weight: 400;
+  font-size: large;
+}
+h3 {
+  margin: 0;
+  margin-bottom: 20px;
+  font-weight: 400;
+  color: hsl(186, 14%, 43%);
+  font-size: medium;
+}
+
+h1 {
+  color: hsl(172, 67%, 45%);
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  font-size: 1.2em;
+  border-radius: 5px;
+  border: 2px solid hsl(189, 41%, 97%);
+  background-color: hsl(189, 47%, 97%);
+  box-sizing: border-box;
+  text-align: right;
+  font-size: x-large;
+  font-weight: 600;
+}
+.custom {
+  width: 100%;
+  text-align: center;
+  color: hsl(183, 100%, 15%);
+}
+button {
+  background-color: hsl(183, 100%, 15%);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px;
+  font-size: 1.2em;
+  cursor: pointer;
+  font-weight: 600;
+  height: 50px;
+}
+button.active {
+  background-color: hsl(172, 67%, 45%);
+}
+#reset {
+  background-color: hsl(172, 67%, 45%);
+
+  margin-top: 20px;
+  color: hsl(183, 100%, 15%);
+}
+label {
+  font-size: 18px;
+
+  letter-spacing: 1px;
+  color: hsl(186, 14%, 43%);
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+#peopleInput {
+  background-image: url("images/icon-person.svg");
+  background-repeat: no-repeat;
+  background-position: 10px center;
+  padding-left: 40px;
+  color: hsl(183, 100%, 15%);
+  margin-bottom: 30px;
+}
+#numInput {
+  background-image: url("images/icon-dollar.svg");
+  background-repeat: no-repeat;
+  background-position: 10px center;
+  padding-left: 40px;
+  color: hsl(183, 100%, 15%);
+}
+.spli {
+  margin: 0;
+  color: hsl(186, 14%, 43%);
+}
+
+@media (min-width: 768px) {
+  main {
+    flex-direction: row;
+    justify-content: center;
+    flex-basis: 50%;
+    padding: 60px;
+    gap: 40px;
+    font-size: x-large;
+  }
+
+  .result {
+    width: 50%;
+    height: 500px;
+    justify-content: space-between;
+    max-width: 500px;
+  }
+  .left {
+    height: 500px;
+  }
+  .percentage-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

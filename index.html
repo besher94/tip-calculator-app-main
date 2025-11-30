@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tip-calculater</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div
+      style="
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        margin: 40px;
+        margin-top: 40px;
+      "
+    >
+      <h1 class="spli">s p l i</h1>
+      <h1 class="spli">t t e r</h1>
+    </div>
+    <main>
+      <div class="left">
+        <div>
+          <label for="">bill</label>
+          <input type="number" required min="0" id="numInput" />
+        </div>
+        <div>
+          <label for="">select tip%</label>
+          <div class="percentage-grid">
+            <button class="tip5">5%</button>
+            <button class="tip10">10%</button>
+            <button class="tip15">15%</button>
+            <button class="tip25">25%</button>
+            <button class="tip50">50%</button>
+            <input
+              class="custom"
+              type="number"
+              max="100"
+              min="0"
+              placeholder="Custom"
+            />
+          </div>
+        </div>
+        <div>
+          <label for="">Number of people</label>
+          <input
+            type="number"
+            min="1"
+            id="peopleInput"
+            value="1"
+            placeholder="Number of People"
+          />
+        </div>
+      </div>
+
+      <div class="result">
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+          "
+        >
+          <div>
+            <h2>Tip amount</h2>
+            <h3>/ person</h3>
+          </div>
+          <h1 id="tip">0.00$</h1>
+        </div>
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+          "
+        >
+          <div>
+            <h2>total</h2>
+            <h3>/ person</h3>
+          </div>
+
+          <h1 id="total">00.$</h1>
+        </div>
+        <button id="reset">Reset</button>
+      </div>
+    </main>
+    <script src="script.js" defer></script>
+  </body>
+</html>
